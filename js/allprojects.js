@@ -247,6 +247,7 @@
       "cats": [
         "web"
       ],
+      "logo": "./assets/logos/quickchat.png",
       "link": "https://chat.shafaq.me"
     },
     {
@@ -263,6 +264,7 @@
       "cats": [
         "web"
       ],
+      "logo": "./assets/logos/clipcraft.svg",
       "link": "https://edit.shafaq.me"
     },
     {
@@ -280,7 +282,7 @@
         "osint",
         "web"
       ],
-      "logo": "./assets/logos/mail2git.svg",
+      "logo": "./assets/logos/git2mail.svg",
       "link": "https://git2mail.vercel.app"
     }
   ];
