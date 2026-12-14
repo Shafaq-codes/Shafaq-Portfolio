@@ -17,6 +17,7 @@
       "cats": [
         "web"
       ],
+      "logo": "./assets/logos/git-commitbox.svg",
       "link": "https://git-commitbox.vercel.app"
     },
     {
