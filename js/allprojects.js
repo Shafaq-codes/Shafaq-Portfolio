@@ -248,7 +248,7 @@
       "cats": [
         "web"
       ],
-      "logo": "./assets/logos/quickchat.png",
+      "logo": "./assets/logos/quickchat.png?v=2",
       "link": "https://chat.shafaq.me"
     },
     {
