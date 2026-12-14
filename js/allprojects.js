@@ -214,6 +214,73 @@
         "3d"
       ],
       "link": "https://3d-room-black.vercel.app"
+    },
+    {
+      "title": "VELOSCRIBE",
+      "sub": "Offline voice typing for Windows in English, Hindi & Hinglish.",
+      "body": "Free, open-source offline voice-to-text desktop app for Windows 10/11 that processes speech locally on-device with zero cloud tracking.",
+      "tags": [
+        "Windows App",
+        "Voice AI",
+        "Offline STT",
+        "Open Source",
+        "Vercel"
+      ],
+      "icon": "fa-solid fa-microphone-lines",
+      "cats": [
+        "ai",
+        "web"
+      ],
+      "link": "https://veloscribe-docs.vercel.app"
+    },
+    {
+      "title": "QUICKCHAT",
+      "sub": "Instant guest chat with zero sign-up or passwords.",
+      "body": "Lightweight real-time guest messaging platform where users pick a unique username and start chatting immediately with local browser session persistence.",
+      "tags": [
+        "Real-Time Chat",
+        "JavaScript",
+        "WebSockets",
+        "Guest Auth"
+      ],
+      "icon": "fa-solid fa-comments",
+      "cats": [
+        "web"
+      ],
+      "link": "https://chat.shafaq.me"
+    },
+    {
+      "title": "CLIPCRAFT STUDIO",
+      "sub": "Browser-based video & photo editing studio.",
+      "body": "Web-based creative media studio for editing videos and photos directly in the browser with timeline controls and visual filters.",
+      "tags": [
+        "Video Editor",
+        "Photo Editor",
+        "Canvas / Web",
+        "Media Studio"
+      ],
+      "icon": "fa-solid fa-clapperboard",
+      "cats": [
+        "web"
+      ],
+      "link": "https://edit.shafaq.me"
+    },
+    {
+      "title": "GIT2MAIL",
+      "sub": "Automated GitHub email finder via commit signatures.",
+      "body": "Discover and verify public email addresses from any GitHub username using public Git commit signatures and profile metadata.",
+      "tags": [
+        "OSINT",
+        "GitHub API",
+        "Git Signatures",
+        "Vercel"
+      ],
+      "icon": "fa-solid fa-at",
+      "cats": [
+        "osint",
+        "web"
+      ],
+      "link": "https://git2mail.vercel.app"
     }
   ];
   const COLORS = ['#e5132b', '#ff3d5a', '#d9b46a', '#46e3a8', '#f4f1ec', '#ff6b81', '#e5132b', '#d9b46a', '#ff3d5a', '#46e3a8', '#f4f1ec', '#ff3d5a'];
