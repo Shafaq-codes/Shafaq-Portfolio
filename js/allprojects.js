@@ -231,7 +231,8 @@
         "ai",
         "web"
       ],
-      "link": "https://veloscribe-docs.vercel.app"
+      "logo": "./assets/logos/veloscribe.svg",
+      "link": "https://veloscribe.shafaq.me"
     },
     {
       "title": "QUICKCHAT",
