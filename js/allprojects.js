@@ -21,7 +21,7 @@
     },
     {
       "title": "MAIL-2-GIT",
-      "sub": "Cryptographic GitHub profile & commit tracer.",
+      "sub": "Find any GitHub username & profile from a Gmail or email address.",
       "body": "Engineered an automated OSINT intelligence tool that traces, discovers, and cryptographically verifies GitHub profiles, commit histories, and public repositories from a target email address using cryptographic Git signatures.",
       "tags": [
         "Python",
@@ -267,7 +267,7 @@
     },
     {
       "title": "GIT2MAIL",
-      "sub": "Automated GitHub email finder via commit signatures.",
+      "sub": "Find any user's public email address from their GitHub username.",
       "body": "Discover and verify public email addresses from any GitHub username using public Git commit signatures and profile metadata.",
       "tags": [
         "OSINT",
@@ -280,6 +280,7 @@
         "osint",
         "web"
       ],
+      "logo": "./assets/logos/mail2git.svg",
       "link": "https://git2mail.vercel.app"
     }
   ];
